@@ -198,6 +198,7 @@ There might be a couple more early ones I missed in this list.
 Copyright and Trademarks:
 All material © Silas S. Brown unless otherwise stated.
 Acrobat is an Adobe trademark.
+Alexa is a trademark of Amazon.com, Inc. or its affiliates.
 Android is a trademark of Google LLC.
 Apache is a registered trademark of The Apache Software Foundation, which from February to July 2023 acknowledged the Chiricahua Apache, the Choctaw Apache, the Fort Sill Apache, the Jicarilla Apache, the Mescalero Apache, the Lipan Apache, the Apache Tribe of Oklahoma, the Plains Apache, the San Carlos Apache, the Tonto Apache, the White Mountain Apache, the Yavapai Apache and the Apache Alliance.
 AppEngine is possibly a trademark of Google LLC.

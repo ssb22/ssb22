@@ -109,6 +109,7 @@ The spectral pattern (spectral power distribution) of non-incandescent lighting 
 
 Copyright and Trademarks:
 All material © Silas S. Brown unless otherwise stated.
+Alexa is a trademark of Amazon.com, Inc. or its affiliates.
 Anglepoise is a registered trademark of Anglepoise Holdings Limited.
 Anwio is a trademark of Shanghai Denglian Trading Co., Ltd.
 CorePro is a trademark of Philips Lighting Holding B.V.

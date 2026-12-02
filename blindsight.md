@@ -60,5 +60,6 @@ I was privileged to have had a good discussion about the brain and visual percep
 
 Copyright and Trademarks:
 All material © Silas S. Brown unless otherwise stated.
+Alexa is a trademark of Amazon.com, Inc. or its affiliates.
 CJK was a registered trademark of The Research Libraries Group, Inc. and subsequently OCLC, but I believe the trademark has expired.
 Any other [trademarks](https://ssb22.user.srcf.net/trademarks.html) I mentioned without realising are trademarks of their respective holders.
